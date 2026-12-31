@@ -1,5 +1,7 @@
 # Livewire Optimistic UI
 
+[![skills.sh](https://skills.sh/b/JordivdB/livewire-optimistic-ui)](https://skills.sh/JordivdB/livewire-optimistic-ui)
+
 An agent skill for building Laravel Livewire interfaces that respond instantly, and that recover correctly when a request fails.
 
 It covers Livewire 4 (`wire:show`, `wire:text`, `#[Json]`, async actions, `$wire`) and has a separate reference for Livewire 3.

@@ -2,6 +2,12 @@
 name: livewire-optimistic-ui
 description: "Make Laravel Livewire interfaces feel instant with optimistic UI: update the screen before the server answers, then reconcile or roll back. Use whenever a Livewire or Livewire + Alpine interaction feels slow, laggy or janky, or when building likes, stars, toggles, archive/delete from a list, inboxes, todo lists, inline adds, quantity steppers, modals, drag-and-drop, or keyboard-driven screens in Livewire, even if the user never says 'optimistic'. Also use for bugs such as counts jumping by two, rows flickering or coming back, toggles flipping back, and UI stuck in the wrong state after a failed request. Covers Livewire 4 (wire:show, wire:text, #[Json], async, $wire) and Livewire 3. Complements Laravel Boost's livewire-development skill and works without it. Not for slow queries or non-Livewire frontends."
 license: MIT
+tags:
+  - laravel
+  - php
+  - livewire
+  - alpinejs
+  - optimistic-ui
 metadata:
   author: JordivdB
   version: "1.0.0"
@@ -122,3 +128,11 @@ Local requests are too fast to reveal these bugs. Throttle the network in the br
 5. A later, unrelated Livewire request does not bring the old state back.
 
 Then remove the temporary code. For PHP tests, including why `assertOk()` proves nothing for `#[Json]`, see [Testing](references/patterns.md#testing).
+
+## Official documentation
+
+- Instant updates: [`wire:show`](https://livewire.laravel.com/docs/4.x/wire-show), [`wire:text`](https://livewire.laravel.com/docs/4.x/wire-text), [`wire:model`](https://livewire.laravel.com/docs/4.x/wire-model), [`wire:sort`](https://livewire.laravel.com/docs/4.x/wire-sort)
+- Actions: [actions](https://livewire.laravel.com/docs/4.x/actions), [`#[Json]`](https://livewire.laravel.com/docs/4.x/attribute-json), [`#[Async]`](https://livewire.laravel.com/docs/4.x/attribute-async)
+- Feedback and errors: [loading states](https://livewire.laravel.com/docs/4.x/loading-states), [JavaScript and interceptors](https://livewire.laravel.com/docs/4.x/javascript)
+- Moving from v3: [upgrade guide](https://livewire.laravel.com/docs/4.x/upgrading)
+- Alpine: [`x-on` modifiers](https://alpinejs.dev/directives/on)
